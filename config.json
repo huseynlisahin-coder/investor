@@ -1,0 +1,18 @@
+{
+  "ayliq_budce_usd": 100,
+  "riskli_hisse_faiz": 10,
+  "broker": {"faiz": 0.2, "minimum_usd": 1.0, "maksimum_usd": 100.0},
+  "aktivler": {
+    "ETF": ["VOO", "VTI", "QQQ", "VXUS", "SCHD"],
+    "Səhm": ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "META", "BRK-B", "JNJ", "V", "KO"],
+    "Kripto": ["BTC-USD", "ETH-USD", "SOL-USD", "XRP-USD", "BNB-USD"]
+  },
+  "xeberdarliq": {
+    "deyisme_1saat_faiz": 5,
+    "deyisme_24saat_faiz": 10,
+    "yuksek_hecm_nisbeti": 0.25,
+    "min_bazar_deyeri_usd": 1000000000,
+    "min_gunluk_hecm_usd": 50000000,
+    "tekrar_etme_saat": 12
+  }
+}
