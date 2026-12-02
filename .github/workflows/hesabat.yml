@@ -1,8 +1,7 @@
 name: Hesabat
 on:
   schedule:
-    - cron: "23 3 * * 2-6"   # panel: ABŞ ticarət günündən sonra, Bakı 07:23
-    - cron: "41 5 * * 6"     # Telegram icmalı: şənbə, Bakı 09:41
+    - cron: "7 14 * * 1-5"   # Bakı 18:07, bazar ertəsi-cümə (qış vaxtı)
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,17 +22,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-
-
-
-
-
-
-
-
-
-                    PORTFEL: ${{ secrets.PORTFEL }}
-          HESABAT_GONDER: ${{ (github.event_name == 'workflow_dispatch' || github.event.schedule == '41 5 * * 6') && '1' || '0' }}
+          PORTFEL: ${{ secrets.PORTFEL }}
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
       - id: yay
