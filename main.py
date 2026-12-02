@@ -5,7 +5,7 @@ from pathlib import Path
 
 import requests
 
-import analiz, panel
+import analiz, panel, portfel
 
 KOK = Path(__file__).parent
 cfg = json.loads((KOK / "config.json").read_text(encoding="utf-8"))
@@ -66,13 +66,6 @@ def hesabat():
         metn.append("\nMəlumatı alınmadı: " + ", ".join(xetalar))
     if os.getenv("HESABAT_GONDER", "1") == "1":
         telegram("\n".join(metn))
-
-
-
-
-
-
-
         portfel.gonder(os.getenv("PORTFEL"), tarixce_al, telegram)
 
 
