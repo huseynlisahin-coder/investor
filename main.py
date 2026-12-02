@@ -68,6 +68,14 @@ def hesabat():
         telegram("\n".join(metn))
 
 
+
+
+
+
+
+        portfel.gonder(os.getenv("PORTFEL"), tarixce_al, telegram)
+
+
 def xeberdarliq():
     basliq = {}
     if os.getenv("COINGECKO_KEY"):
