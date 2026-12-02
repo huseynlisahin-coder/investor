@@ -1,11 +1,38 @@
 {
   "ayliq_budce_usd": 100,
   "riskli_hisse_faiz": 10,
-  "broker": {"faiz": 0.2, "minimum_usd": 1.0, "maksimum_usd": 100.0},
+  "broker": {
+    "faiz": 0.2,
+    "minimum_usd": 1.0,
+    "maksimum_usd": 100.0
+  },
   "aktivler": {
-    "ETF": ["VOO", "VTI", "QQQ", "VXUS", "SCHD"],
-    "Səhm": ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "META", "BRK-B", "JNJ", "V", "KO"],
-    "Kripto": ["BTC-USD", "ETH-USD", "SOL-USD", "XRP-USD", "BNB-USD"]
+    "ETF": [
+      "VOO",
+      "VTI",
+      "QQQ",
+      "VXUS",
+      "SCHD"
+    ],
+    "Səhm": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "NVDA",
+      "META",
+      "BRK-B",
+      "JNJ",
+      "V",
+      "KO"
+    ],
+    "Kripto": [
+      "BTC-USD",
+      "ETH-USD",
+      "SOL-USD",
+      "XRP-USD",
+      "BNB-USD"
+    ]
   },
   "xeberdarliq": {
     "deyisme_1saat_faiz": 5,
@@ -14,5 +41,27 @@
     "min_bazar_deyeri_usd": 1000000000,
     "min_gunluk_hecm_usd": 50000000,
     "tekrar_etme_saat": 12
+  },
+  "adlar": {
+    "VOO": "Vanguard S&P 500 ETF",
+    "VTI": "Vanguard Total Stock Market ETF",
+    "QQQ": "Invesco QQQ Trust",
+    "VXUS": "Vanguard Total International Stock ETF",
+    "SCHD": "Schwab U.S. Dividend Equity ETF",
+    "AAPL": "Apple",
+    "MSFT": "Microsoft",
+    "GOOGL": "Alphabet (Google), Class A",
+    "AMZN": "Amazon",
+    "NVDA": "NVIDIA",
+    "META": "Meta Platforms",
+    "BRK-B": "Berkshire Hathaway, Class B",
+    "JNJ": "Johnson & Johnson",
+    "V": "Visa",
+    "KO": "Coca-Cola",
+    "BTC-USD": "Bitcoin",
+    "ETH-USD": "Ethereum",
+    "SOL-USD": "Solana",
+    "XRP-USD": "XRP",
+    "BNB-USD": "BNB"
   }
 }

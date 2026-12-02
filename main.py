@@ -59,8 +59,9 @@ def hesabat():
     (KOK / "site" / "index.html").write_text(panel.qur(netice, cfg, yaranma, xetalar), encoding="utf-8")
     metn = ["📊 Həftəlik icmal (texniki bal, tövsiyə deyil)"]
     for qrup, siyahi in netice.items():
-        ust = sorted(siyahi, key=lambda r: -r["bal"])[:3]
-        metn.append(f"\n{qrup}:\n" + "\n".join(f'• {r["simvol"]}: {r["bal"]}/100, risk: {r["risk"].lower()}' for r in ust))
+        ust = sorted(siyahi, key=lambda r: -r["bal"])
+        ad = lambda s: cfg.get("adlar", {}).get(s, s)
+        metn.append(f"\n{qrup}:\n" + "\n".join(f'• {r["simvol"]} ({ad(r["simvol"])}): {r["bal"]}/100, risk: {r["risk"].lower()}' for r in ust))
     if xetalar:
         metn.append("\nMəlumatı alınmadı: " + ", ".join(xetalar))
     if os.getenv("HESABAT_GONDER", "1") == "1":

@@ -36,7 +36,7 @@ def qur(netice, cfg, yaranma, xetalar):
                  '<th>1 il</th><th>200 günlük trend</th><th>Risk</th><th>Ən böyük düşüş</th><th>Son tarix</th></tr>')
         for r in sorted(siyahi, key=lambda r: -r["bal"]):
             trend = "Üstündə" if r["qiymet"] > r["ort200"] else "Altında"
-            h.append(f'<tr><td><b>{escape(r["simvol"])}</b></td><td>{r["bal"]}</td><td>${r["qiymet"]:,.2f}</td>'
+            h.append(f'<tr><td><b>{escape(r["simvol"])}</b><br><small>{escape(cfg.get("adlar", {}).get(r["simvol"], ""))}</small></td><td>{r["bal"]}</td><td>${r["qiymet"]:,.2f}</td>'
                      f'<td>{faiz(r["getiri_1il"])}</td><td>{trend}</td><td>{r["risk"]}</td>'
                      f'<td>{r["en_boyuk_dusus"]:.0f}%</td><td>{r["tarix"]}</td></tr>')
         h.append('</table></div></section>')
